@@ -1,0 +1,13 @@
+citHeader("To cite roundR in publications use:")
+
+citEntry(
+  entry    = "Manual",
+  title    = "meganmc02/roundR: Version 0.2.0 - First release",
+  author   = "Megan McEntee",
+  year     = "2026",
+  doi      = "10.5281/zenodo.24921172",
+  url      = "github.com/meganmc02/roundR",
+  textVersion = paste(
+"Megan Mcentee (2026)). meganmc02/roundR: Version 0.2.0 - First release (Version v0.2.0) [Computer software]. https://doi.org/10.5281/zenodo.24921172"
+  )
+)
